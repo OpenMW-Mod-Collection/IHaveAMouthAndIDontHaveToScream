@@ -15,5 +15,5 @@ If playing with [N'Garde](https://www.nexusmods.com/morrowind/mods/58658), load 
 
 ## Credits
 
-**Sosnoviy Bor** - Author
+**Sosnoviy Bor** - Author  
 **Kekeke233** - Inspiration ([Still Tongues](https://www.nexusmods.com/morrowind/mods/61348))
